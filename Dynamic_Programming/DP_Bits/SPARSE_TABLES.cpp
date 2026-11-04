@@ -24,6 +24,8 @@
     - for k = 1 to LOG(N)  // for all 2** subarray sizes
         for i = 0 to i + (1 << (k - 1)) < N(go till whatever's possible), 
             set sparse[i][k] = min(sparse[i][k - 1], sparse[i + (1 <<(k - 1))][k - 1]) 
+        - sparse logic -> 2^i = 2^(i - 1) + 2^(i - 1)
+        [i][8] = [i][4] + [i + 4][4]
 
     - handling range query for [L, R]
     length = R - L + 1
